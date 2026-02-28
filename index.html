@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Voli | iPhone Landing View</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero-copy">
+        <p class="label">Voli Preview</p>
+        <h1>Structured nicotine reduction, now in your pocket.</h1>
+        <p>
+          A phone-first experience that mirrors Voli's product thesis: keep ritual, reduce exposure,
+          and make tapering deterministic with firmware + data.
+        </p>
+      </header>
+
+      <div class="iphone-shell" aria-label="Voli iPhone app preview">
+        <div class="notch"></div>
+        <div class="screen">
+          <div class="status-row">
+            <span>9:41</span>
+            <div class="status-icons" aria-hidden="true">
+              <span class="dot"></span>
+              <span class="bar"></span>
+              <span class="battery">87%</span>
+            </div>
+          </div>
+
+          <div class="app-header">
+            <div>
+              <p class="eyebrow">Good morning, Karim</p>
+              <h2>My Voli Pod</h2>
+            </div>
+            <span class="stage-chip">Week 5 of 12</span>
+          </div>
+
+          <nav class="tabs" role="tablist" aria-label="Voli sections">
+            <button class="tab is-active" role="tab" aria-selected="true" data-tab="pod">Pod</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="journey">Journey</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="profile">Profile</button>
+            <button class="tab" role="tab" aria-selected="false" data-tab="insights">Insights</button>
+          </nav>
+
+          <main class="panel-wrap">
+            <section id="pod" class="panel is-active" role="tabpanel" aria-label="Pod">
+              <article class="card pod-card">
+                <div>
+                  <p class="card-label">Current pod blend</p>
+                  <h3>12 mg baseline tapering to 9 mg</h3>
+                </div>
+                <div class="ring" aria-label="Nicotine reduction progress">
+                  <span>41%</span>
+                </div>
+              </article>
+
+              <article class="card split">
+                <div>
+                  <p class="card-label">Nicotine reservoir</p>
+                  <h4>64%</h4>
+                </div>
+                <div>
+                  <p class="card-label">Nicotine-free reservoir</p>
+                  <h4>36%</h4>
+                </div>
+              </article>
+
+              <article class="card">
+                <p class="card-label">Firmware lock</p>
+                <ul class="clean-list">
+                  <li>Next reduction step unlocks in <strong>4 days</strong></li>
+                  <li>Blend changes are enforced on-device</li>
+                  <li>No manual override during stabilization interval</li>
+                </ul>
+              </article>
+
+              <div class="cta-row">
+                <button type="button" class="btn btn-primary">Order next pod pack</button>
+                <button type="button" class="btn btn-ghost">View safety info</button>
+              </div>
+            </section>
+
+            <section id="journey" class="panel" role="tabpanel" aria-label="Journey">
+              <article class="card">
+                <p class="card-label">Structured taper timeline</p>
+                <h3>Volatility is the enemy. Structure is the solution.</h3>
+                <div class="timeline">
+                  <div class="timeline-item done">
+                    <span>W1</span>
+                    <p>Baseline set at 12 mg</p>
+                  </div>
+                  <div class="timeline-item done">
+                    <span>W3</span>
+                    <p>Stabilized at 10.5 mg</p>
+                  </div>
+                  <div class="timeline-item current">
+                    <span>W5</span>
+                    <p>Current interval at 9 mg</p>
+                  </div>
+                  <div class="timeline-item">
+                    <span>W8</span>
+                    <p>Upcoming step to 7.5 mg</p>
+                  </div>
+                  <div class="timeline-item">
+                    <span>W12</span>
+                    <p>Target: 4.5 mg maintenance</p>
+                  </div>
+                </div>
+              </article>
+
+              <article class="card">
+                <p class="card-label">Adherence snapshot</p>
+                <div class="stats-grid">
+                  <div>
+                    <h4>94%</h4>
+                    <p>Dose compliance</p>
+                  </div>
+                  <div>
+                    <h4>22</h4>
+                    <p>Consecutive days active</p>
+                  </div>
+                </div>
+              </article>
+            </section>
+
+            <section id="profile" class="panel" role="tabpanel" aria-label="Profile">
+              <article class="card">
+                <p class="card-label">Bio & baseline</p>
+                <ul class="profile-list">
+                  <li><span>Name</span><strong>Karim Nabi</strong></li>
+                  <li><span>Age</span><strong>31</strong></li>
+                  <li><span>Location</span><strong>London, UK</strong></li>
+                  <li><span>Primary goal</span><strong>Reduce dependence in 12 weeks</strong></li>
+                  <li><span>Starting nicotine level</span><strong>12 mg</strong></li>
+                  <li><span>Daily puff estimate</span><strong>~180 puffs</strong></li>
+                </ul>
+              </article>
+
+              <article class="card">
+                <p class="card-label">Behavior continuity settings</p>
+                <ul class="clean-list">
+                  <li>Morning ritual preserved</li>
+                  <li>Automatic taper alerts at 08:30</li>
+                  <li>Craving check-ins enabled</li>
+                </ul>
+              </article>
+            </section>
+
+            <section id="insights" class="panel" role="tabpanel" aria-label="Insights">
+              <article class="card">
+                <p class="card-label">Weekly insights</p>
+                <h3>Projected outcome if current adherence holds:</h3>
+                <p class="highlight">~38% lower nicotine exposure by week 8.</p>
+              </article>
+
+              <article class="card split">
+                <div>
+                  <p class="card-label">Pod refill cycle</p>
+                  <h4>Every 14 days</h4>
+                </div>
+                <div>
+                  <p class="card-label">Estimated program value</p>
+                  <h4>£150 LTV</h4>
+                </div>
+              </article>
+
+              <article class="card">
+                <p class="card-label">Data layer</p>
+                <p>
+                  Voli's adaptive system learns from usage, stabilization response, and cohort outcomes
+                  to optimize future taper schedules.
+                </p>
+              </article>
+            </section>
+          </main>
+
+          <footer class="bottom-nav" aria-label="Bottom navigation">
+            <button class="bottom-item active" type="button">Home</button>
+            <button class="bottom-item" type="button">Pods</button>
+            <button class="bottom-item" type="button">Plan</button>
+            <button class="bottom-item" type="button">Me</button>
+          </footer>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
